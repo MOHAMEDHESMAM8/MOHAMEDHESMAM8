@@ -1,71 +1,81 @@
-<h1 align="center">Hi 👋, I'm Mohamed Hesham Soliman</h1>
-<h3 align="center">Software Engineer | PHP, WordPress & Flutter</h3>
+# Mohamed Hesham Soliman
 
-<p align="center">
-  Software Engineer with 4+ years of experience dedicated to clean architecture, scalable development, and delivering high-quality solutions for web and mobile.
-</p>
+**Full-Stack Developer: Laravel, NestJS, Flutter**
 
-<p align="center">
-  <a href="https://mohamedhesmam.netlify.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=Netlify&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://linkedin.com/in/mohammedhesham888" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:hesmammohammed@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://drive.google.com/file/d/1UGkwsByqLumvL3U-UEfMTRAe2oU3Eo2x/view?usp=sharing" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-4CAF50?style=for-the-badge&logo=google-drive&logoColor=white" alt="Resume" />
-  </a>
-</p>
+I build products end to end, from the database and API to the web app and the App Store release. I have 5+ years of paid software work behind me, and I'm currently a Software Engineer at IIS E-Solutions. Based in Alexandria, Egypt. Open to remote work and relocation.
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-121822?style=for-the-badge)](https://mohamed-hesham.pages.dev/)
+[![CV](https://img.shields.io/badge/CV_(PDF)-121822?style=for-the-badge)](https://mohamed-hesham.pages.dev/Mohamed-Hesham-Soliman-CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mohammedhesham888)
+[![Email](https://img.shields.io/badge/Email-B5472F?style=for-the-badge)](mailto:hesmammohammed@gmail.com)
 
-### 👨‍💻 About Me
-- 🌐 **Portfolio:** Check out my projects at **[mohamedhesmam.netlify.app](https://mohamedhesmam.netlify.app/)**
-- 💼 **Current Role:** PHP Backend & Flutter Developer at *IIS E-SOLUTIONS* and *Resala Charity*.
-- 🔭 **Currently working on:** Comprehensive healthcare platforms, e-commerce solutions, and high-traffic volunteer management apps.
-- 🌱 **Specialties:** Custom WordPress Plugin/Theme Development, Flutter Mobile Apps, Django Rest Framework APIs, and Clean Architecture.
-- 💬 **Ask me about:** `PHP`, `Flutter`, `WordPress`, `Django`, and `Firebase`.
+## Featured work
 
----
+Most of my recent code is in private company repositories, so the links below go to the live products.
 
-### 🚀 Featured Projects
+### Omnio: multi-tenant SaaS for marketing agencies
 
-* **OBA Health Club:** Developed a robust medical platform (WordPress) and corresponding mobile app (Flutter) featuring e-commerce, video consultations, push notifications, and In-App Purchases (IAP) backed by CI/CD pipelines.
-* **Shahbandr Platform:** Engineered the main dashboard to enhance performance, integrated modern payment gateways, and built a live customer chat system.
-* **ERP & E-Learning Systems:** Built highly scalable APIs using Django Rest Framework (DRF) to manage complex data like warehouses, sales, and role-based video course platforms.
-* **Swak Plugin & QafAuction:** Created custom, drag-and-drop WordPress plugins and real-time multi-vendor auction platforms using PHP.
+- Laravel 13 API with 300+ endpoints, tenant isolation, role-based permissions, 2FA and audit logs
+- Publishing to 7 social platforms, a unified inbox, ads reporting and subscription billing
+- OAuth-secured MCP server that connects Omnio to ChatGPT
+- 600+ automated tests, with Docker and GitLab CI/CD
+- Flutter employee app with geofenced attendance, push notifications and biometric login
 
----
+`Laravel` `PostgreSQL` `Redis` `React` `TypeScript` `Flutter`
 
-### 💻 Languages and Tools
+[Website](https://omniohub.ai/) · [App Store](https://apps.apple.com/us/app/omnio-hub/id6839621880) · [Google Play](https://play.google.com/store/apps/details?id=ai.omniohub.omnio)
 
-<p align="left"> 
-  <a href="https://www.php.net" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="php" width="45" height="45"/></a>
-  <a href="https://dart.dev" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt="dart" width="45" height="45"/></a> 
-  <a href="https://flutter.dev" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="flutter" width="45" height="45"/></a>
-  <a href="https://wordpress.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/wordpress/wordpress-plain.svg" alt="wordpress" width="45" height="45"/></a>
-  <a href="https://laravel.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="laravel" width="45" height="45"/></a>
-  <a href="https://www.djangoproject.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="django" width="45" height="45"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="45" height="45"/></a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/></a> 
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="csharp" width="45" height="45"/></a> 
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" alt="firebase" width="45" height="45"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="mysql" width="45" height="45"/></a> 
-  <a href="https://git-scm.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" width="45" height="45"/></a>  
-</p>
+### Expert Sports: football ticketing platform
 
----
+- NestJS API, Next.js admin portal, and one Flutter app for both fans and gate staff
+- HMAC-signed QR tickets, scanned at the gate
 
-### 📊 GitHub Stats
+`NestJS` `Prisma` `PostgreSQL` `Redis` `Next.js` `Flutter`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedhesmam8&show_icons=true&locale=en&theme=radical&hide_border=true" alt="Mohamed's GitHub stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamedhesmam8&theme=radical&hide_border=true" alt="Mohamed's GitHub Streak" width="48%" />
-</p>
+[Website](https://expertsport.app/) · [App Store](https://apps.apple.com/us/app/expert-sports/id6834369268) · [Google Play](https://play.google.com/store/apps/details?id=com.iis.stadiumtickets)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedhesmam8&layout=compact&theme=radical&hide_border=true" alt="Top Languages" width="60%" />
-</p>
+### StockSense AI: inventory copilot for WooCommerce
+
+- Forecasting engine written in code (Holt-Winters, Croston, ABC/XYZ, reorder points)
+- Claude API for daily briefs, purchase plans and a chat assistant with 18 tools
+
+`Next.js` `TypeScript` `PostgreSQL` `Claude API` `PHP`
+
+### More projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [OBA Health Club](https://obahealthclub.com/) | Medical platform with e-commerce, memberships and video consultations, plus a mobile app with in-app purchases | WordPress, Stripe, Flutter |
+| [Resala Volunteer App](https://play.google.com/store/apps/details?id=com.volunteer_resala.app) | Volunteer management for a charity with 2,000 registered users | Flutter |
+| [ERP API](https://github.com/MOHAMEDHESMAM8/Daftra-API) | Warehouses, sales, purchases, employees and appointments | Django REST Framework |
+| [E-learning API](https://github.com/MOHAMEDHESMAM8/Nolaqen-API) | Course platform with role-based access and hosted video | Django REST Framework |
+| [WooCommerce checkout plugin](https://github.com/MOHAMEDHESMAM8/wc-checkout-customization) | Checkout fields and recommendations that change with the cart | PHP, WordPress |
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Backend** | PHP, Laravel, NestJS, Node.js, Django REST Framework, WordPress, WooCommerce |
+| **Frontend** | TypeScript, JavaScript, React, Next.js |
+| **Mobile** | Flutter, Dart, Riverpod, BLoC, Firebase, in-app purchases |
+| **Data** | PostgreSQL, MySQL, Redis, Prisma |
+| **Infrastructure** | Docker, GitLab CI/CD, Xcode Cloud, Nginx |
+| **AI** | Claude API, Model Context Protocol (MCP) |
+| **Testing** | Pest, PHPUnit, Jest, Vitest |
+
+## Experience
+
+| Period | Role | Company |
+| --- | --- | --- |
+| Apr 2025 – Present | Software Engineer (PHP Backend & Flutter) | IIS E-Solutions |
+| May 2024 – Apr 2026 | Flutter Developer | Resala Charity |
+| Jan 2025 – Apr 2025 | PHP Developer | Shahbandr |
+| Feb 2023 – Dec 2024 | PHP Backend Developer | ThemesCamp |
+| 2022 – 2024 | Flutter Developer | Freelance |
+| Jan 2021 – Jan 2023 | Django Developer | Freelance |
+
+B.Sc. in Software Engineering / Computer Science, Kafr El Sheikh University, 2023.
+
+## Contact
+
+The fastest way to reach me is [email](mailto:hesmammohammed@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mohammedhesham888).
